@@ -1,0 +1,11 @@
+id,name,category,quantity,unit,minQuantity,lastUpdated,status
+1,Romaine Lettuce,Vegetables,45,units,20,2 hours ago,good
+2,Chicken Breast,Protein,15,kg,10,5 hours ago,low
+3,Quinoa,Grains,8,kg,15,1 day ago,critical
+4,Parmesan Cheese,Dairy,30,kg,10,3 hours ago,good
+5,Fresh Mango,Fruits,12,kg,10,4 hours ago,low
+6,Olive Oil,Pantry,25,liters,8,1 day ago,good
+7,Tomatoes,Vegetables,35,kg,20,2 hours ago,good
+8,Salmon,Protein,22,kg,15,1 hour ago,good
+9,Rice,Grains,50,kg,25,3 hours ago,good
+10,Almond Milk,Dairy,18,liters,10,2 hours ago,low

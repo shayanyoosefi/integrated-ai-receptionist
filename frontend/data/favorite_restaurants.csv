@@ -1,0 +1,7 @@
+id,name,cuisine,rating,reviews,deliveryTime,distance,image,totalOrders,lastOrder,favoriteItems
+1,The Green Kitchen,Healthy,4.8,342,25-35 min,2.3 km,https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400,12,2 days ago,"Caesar Salad, Grilled Chicken Bowl"
+2,Sushi Master,Asian,4.9,688,35-45 min,4.2 km,https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=400,9,5 days ago,"California Roll, Tuna Sashimi"
+3,Pizza Paradise,Italian,4.6,521,30-40 min,3.1 km,https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400,8,1 week ago,"Margherita Pizza, Garlic Bread"
+4,Burger Heaven,American,4.5,412,20-30 min,1.8 km,https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400,7,3 days ago,"Classic Burger, Cheese Fries"
+5,Thai Express,Thai,4.4,298,30-40 min,2.8 km,https://images.unsplash.com/photo-1559181567-c3190ca9959b?w=400,5,1 week ago,"Pad Thai, Tom Yum Soup"
+6,Mediterranean Bistro,Mediterranean,4.7,445,25-35 min,3.5 km,https://images.unsplash.com/photo-1544025162-d76694265947?w=400,6,4 days ago,"Hummus Plate, Greek Salad"

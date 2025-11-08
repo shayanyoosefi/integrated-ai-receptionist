@@ -1,0 +1,268 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-slate-800;
+  }
+  :root.theme-dark body {
+    /* Dark indigo gradient background inspired by OOS */
+    background: radial-gradient(1200px 800px at 70% 10%, #3f3cbb 0%, #1b1f3b 40%, #0b1120 100%);
+    @apply text-slate-100 antialiased;
+  }
+  :root.theme-light body {
+    @apply bg-gray-50 text-gray-900 antialiased;
+  }
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+  
+  /* Theme-aware text colors */
+  :root.theme-dark h1, :root.theme-dark h2, :root.theme-dark h3, :root.theme-dark h4 {
+    @apply text-slate-100;
+  }
+  :root.theme-light h1, :root.theme-light h2, :root.theme-light h3, :root.theme-light h4 {
+    @apply text-gray-900;
+  }
+  
+  /* Theme-aware paragraph colors */
+  :root.theme-dark p {
+    @apply text-slate-300;
+  }
+  :root.theme-light p {
+    @apply text-gray-600;
+  }
+  
+  /* Theme-aware small text colors */
+  :root.theme-dark .text-muted {
+    @apply text-slate-400;
+  }
+  :root.theme-light .text-muted {
+    @apply text-gray-500;
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-xl shadow-sm p-6 transition-all duration-200;
+  }
+  :root.theme-dark .card { @apply bg-slate-900 text-slate-100 border border-slate-800; }
+  :root.theme-light .card { @apply bg-white text-gray-900 border border-gray-100; }
+  
+  .card:hover {
+    @apply shadow-md;
+  }
+
+  /* Waveform animation */
+  .waveform-bar {
+    animation: waveform 0.8s infinite ease-in-out;
+  }
+
+  @keyframes waveform {
+    0%, 100% {
+      height: 8px;
+    }
+    50% {
+      height: 48px;
+    }
+  }
+  
+  .btn-primary {
+    @apply px-4 py-2 rounded-lg font-medium transition-colors duration-200 shadow-sm;
+  }
+  :root.theme-dark .btn-primary { @apply bg-clover-600 text-white hover:bg-clover-500; }
+  :root.theme-light .btn-primary { @apply bg-clover-600 text-white hover:bg-clover-700; }
+  
+  .btn-secondary {
+    @apply px-4 py-2 rounded-lg font-medium transition-colors duration-200;
+  }
+  :root.theme-dark .btn-secondary { @apply bg-slate-800 text-slate-200 hover:bg-slate-700 border border-slate-700; }
+  :root.theme-light .btn-secondary { @apply bg-gray-100 text-gray-700 hover:bg-gray-200 border border-gray-200; }
+  
+  .input-field {
+    @apply w-full px-4 py-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-clover-500 focus:border-transparent transition-all duration-200;
+  }
+  :root.theme-dark .input-field { @apply bg-slate-900 text-slate-100 placeholder-slate-400 border border-slate-700; }
+  :root.theme-light .input-field { @apply bg-white text-gray-900 placeholder-gray-400 border border-gray-300; }
+  
+  .badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+  }
+  
+  .badge-success {
+    @apply bg-clover-100 text-clover-900;
+  }
+  
+  .badge-warning {
+    @apply bg-yellow-100 text-yellow-900;
+  }
+  
+  .badge-danger {
+    @apply bg-red-100 text-red-900;
+  }
+  
+  .badge-info {
+    @apply bg-blue-100 text-blue-900;
+  }
+  
+  /* Theme-aware table styles */
+  .table {
+    @apply w-full;
+  }
+  
+  .table thead {
+    @apply border-b;
+  }
+  :root.theme-dark .table thead {
+    @apply bg-slate-800 border-slate-700;
+  }
+  :root.theme-light .table thead {
+    @apply bg-gray-50 border-gray-200;
+  }
+  
+  .table th {
+    @apply px-6 py-3 text-left text-xs font-medium uppercase tracking-wider;
+  }
+  :root.theme-dark .table th {
+    @apply text-slate-400;
+  }
+  :root.theme-light .table th {
+    @apply text-gray-500;
+  }
+  
+  .table tbody {
+    @apply divide-y;
+  }
+  :root.theme-dark .table tbody {
+    @apply bg-slate-900 divide-slate-700;
+  }
+  :root.theme-light .table tbody {
+    @apply bg-white divide-gray-200;
+  }
+  
+  .table tr {
+    @apply transition-colors;
+  }
+  :root.theme-dark .table tr:hover {
+    @apply bg-slate-800;
+  }
+  :root.theme-light .table tr:hover {
+    @apply bg-gray-50;
+  }
+  
+  .table td {
+    @apply px-6 py-4 whitespace-nowrap;
+  }
+
+  /* Selected row style for tables */
+  .row-selected {
+    @apply bg-clover-50;
+  }
+  :root.theme-dark .row-selected {
+    @apply bg-slate-800 ring-1 ring-clover-600/30;
+  }
+  
+  /* Theme-aware search input */
+  .search-input {
+    @apply flex items-center rounded-xl px-4 py-3 shadow-sm transition-all duration-200 border;
+  }
+  :root.theme-dark .search-input {
+    @apply bg-slate-900/70 border-slate-700 backdrop-blur-sm;
+  }
+  :root.theme-light .search-input {
+    @apply bg-white border-gray-200;
+  }
+  .search-input:hover {
+    @apply border-slate-600;
+  }
+  .search-input:focus-within {
+    @apply ring-2 ring-clover-500/30 border-clover-600 shadow-md;
+  }
+  
+  .search-input input {
+    @apply flex-1 outline-none bg-transparent;
+  }
+  :root.theme-dark .search-input input {
+    @apply text-slate-100 placeholder-slate-400;
+  }
+  :root.theme-light .search-input input {
+    @apply text-gray-700 placeholder-gray-400;
+  }
+  
+  .search-input .search-icon {
+    @apply w-5 h-5 mr-3 transition-colors duration-200;
+  }
+  :root.theme-dark .search-input .search-icon {
+    @apply text-slate-400;
+  }
+  :root.theme-light .search-input .search-icon {
+    @apply text-gray-400;
+  }
+  .search-input:focus-within .search-icon {
+    @apply text-clover-500;
+  }
+
+  /* Large variant for prominent page search bars */
+  .search-input--lg {
+    @apply px-5 py-4 rounded-2xl shadow-lg;
+  }
+  
+  /* Theme-aware tab styles */
+  .tab {
+    @apply px-6 py-3 rounded-lg font-medium transition-all;
+  }
+  
+  .tab-active {
+    @apply shadow-md;
+  }
+  :root.theme-dark .tab-active {
+    @apply bg-clover-600 text-white;
+  }
+  :root.theme-light .tab-active {
+    @apply bg-clover-600 text-white;
+  }
+  
+  .tab-inactive {
+    @apply hover:bg-opacity-80;
+  }
+  :root.theme-dark .tab-inactive {
+    @apply bg-slate-800 text-slate-200 hover:bg-slate-700;
+  }
+  :root.theme-light .tab-inactive {
+    @apply bg-white text-gray-700 hover:bg-gray-50;
+  }
+  
+  /* Theme-aware stats cards */
+  .stat-card {
+    @apply flex items-center space-x-3;
+  }
+  
+  .stat-icon {
+    @apply w-12 h-12 rounded-lg flex items-center justify-center;
+  }
+  
+  .stat-label {
+    @apply text-sm;
+  }
+  :root.theme-dark .stat-label {
+    @apply text-slate-400;
+  }
+  :root.theme-light .stat-label {
+    @apply text-gray-600;
+  }
+  
+  .stat-value {
+    @apply text-2xl font-bold;
+  }
+  :root.theme-dark .stat-value {
+    @apply text-slate-100;
+  }
+  :root.theme-light .stat-value {
+    @apply text-gray-900;
+  }
+}
+
+
+ 
+

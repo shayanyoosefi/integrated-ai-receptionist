@@ -1,0 +1,9 @@
+id,type,name,email,subject,message,rating,sentiment,restaurant,date,status
+1,customer,Sarah Johnson,sarah.j@email.com,Excellent service and food quality,"I absolutely love The Green Kitchen! The food is always fresh and the delivery is super fast. The AI receptionist was very helpful in answering my questions about allergens.",5,positive,The Green Kitchen,2 hours ago,new
+2,restaurant,John Smith,john@greenkitchen.com,Request for additional features,"The platform is great but I would love to see more analytics features especially customer retention metrics and seasonal trend analysis.",4,neutral,The Green Kitchen,5 hours ago,reviewed
+3,customer,Michael Chen,mchen@email.com,Delivery was late,"My order from Pizza Paradise was 30 minutes late. The food was still warm but I expected better timing.",3,negative,Pizza Paradise,1 day ago,resolved
+4,customer,Emily Rodriguez,emily.r@email.com,Amazing sushi quality,"Sushi Master never disappoints! The fish is always fresh and the presentation is beautiful. Highly recommend the dragon roll.",5,positive,Sushi Master,3 hours ago,new
+5,restaurant,Maria Garcia,maria@pizzaparadise.com,Feature request for bulk orders,"Would love to see a feature for handling large group orders and corporate catering requests.",4,neutral,Pizza Paradise,1 day ago,reviewed
+6,customer,David Kim,david.k@email.com,Great burger but slow service,"The burger was delicious but the wait time was longer than expected. Food quality is excellent though.",4,neutral,Burger Heaven,2 days ago,new
+7,customer,Jessica Taylor,j.taylor@email.com,Perfect pizza every time,"Pizza Paradise consistently delivers amazing pizza. The crust is always perfect and the toppings are fresh.",5,positive,Pizza Paradise,4 hours ago,new
+8,restaurant,Kenji Tanaka,kenji@sushimaster.com,Need better inventory management,"The current inventory system works but could use more detailed reporting and automated reorder suggestions.",3,neutral,Sushi Master,6 hours ago,reviewed

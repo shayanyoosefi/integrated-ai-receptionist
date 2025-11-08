@@ -1,0 +1,7 @@
+id,name,description,items,originalPrice,discountPrice,discount,active,createdDate
+1,Healthy Lunch Combo,"Perfect light lunch with salad and drink","Caesar Salad, Green Smoothie",20.00,16.50,17.5,true,Jan 15 2024
+2,Protein Power Bowl,"High protein meal with chicken and quinoa","Grilled Chicken Bowl, Fresh Juice",22.50,19.99,11.1,true,Jan 20 2024
+3,Vegetarian Delight,"Plant-based meal with quinoa and avocado","Quinoa Bowl, Avocado Toast",22.50,18.99,15.6,true,Feb 1 2024
+4,Sweet Treat Combo,"Dessert combo with cake and juice","Chocolate Cake, Fresh Juice",13.00,10.99,15.4,false,Feb 10 2024
+5,Family Feast,"Large combo for sharing","Caesar Salad, Grilled Chicken Bowl, Sweet Potato Fries, 2 Fresh Juices",45.00,38.99,13.4,true,Feb 15 2024
+6,Quick Bite,"Light snack combo","Avocado Toast, Fresh Juice",15.50,12.99,16.2,true,Feb 20 2024

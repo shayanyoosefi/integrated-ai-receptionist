@@ -1,0 +1,9 @@
+id,restaurant,items,total,status,time,estimatedDelivery,address,completedAt
+ORD-001,The Green Kitchen,"Caesar Salad, Grilled Chicken, Smoothie",34.50,in_delivery,2:45 PM,3:15 PM,123 Main St Apt 4B,
+ORD-002,Pizza Paradise,"Margherita Pizza, Garlic Bread",28.00,preparing,3:00 PM,3:45 PM,123 Main St Apt 4B,
+ORD-003,Sushi Master,"California Roll, Tuna Sashimi, Miso Soup",45.00,completed,Yesterday 7:30 PM,,Yesterday 8:15 PM,Yesterday 8:15 PM
+ORD-004,Burger Heaven,"Classic Burger, French Fries, Coke",22.50,completed,2 days ago,,2 days ago,2 days ago
+ORD-005,The Green Kitchen,"Avocado Toast, Green Smoothie",18.75,completed,1 week ago,,1 week ago,1 week ago
+ORD-006,Pizza Paradise,"Pepperoni Pizza, Caesar Salad",32.00,completed,2 weeks ago,,2 weeks ago,2 weeks ago
+ORD-007,Sushi Master,"Dragon Roll, Salmon Sashimi",38.50,completed,3 weeks ago,,3 weeks ago,3 weeks ago
+ORD-008,Burger Heaven,"Bacon Burger, Onion Rings",26.00,completed,1 month ago,,1 month ago,1 month ago

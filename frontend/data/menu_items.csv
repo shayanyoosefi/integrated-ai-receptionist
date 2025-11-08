@@ -1,0 +1,9 @@
+id,name,description,price,category,available,image
+1,Caesar Salad,Fresh romaine lettuce with parmesan and croutons,12.50,Salads,true,https://images.unsplash.com/photo-1546793665-c74683f339c1?w=200
+2,Grilled Chicken Bowl,Quinoa grilled chicken and roasted vegetables,15.00,Mains,true,https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=200
+3,Green Smoothie,Spinach banana mango and almond milk,7.50,Drinks,false,https://images.unsplash.com/photo-1610970881699-44a5587cabec?w=200
+4,Avocado Toast,Smashed avocado on sourdough with sea salt,9.50,Salads,true,https://images.unsplash.com/photo-1541519227354-08fa5d50c44d?w=200
+5,Quinoa Bowl,Quinoa with roasted vegetables and tahini,13.00,Mains,true,https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=200
+6,Fresh Juice,Orange carrot and ginger juice,6.00,Drinks,true,https://images.unsplash.com/photo-1621506289937-a8e4df2404b5?w=200
+7,Sweet Potato Fries,Crispy sweet potato fries with sea salt,8.50,Sides,true,https://images.unsplash.com/photo-1576107232684-1279f390859f?w=200
+8,Chocolate Cake,Rich chocolate cake with berries,7.00,Desserts,true,https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=200

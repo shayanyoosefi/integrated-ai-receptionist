@@ -1,0 +1,9 @@
+id,name,owner,email,phone,address,cuisine,status,revenue,orders,rating,joinedDate,approvedDate,image,deliveryTime,distance
+1,The Green Kitchen,John Smith,john@greenkitchen.com,+1 (555) 111-2222,123 Health St New York NY,Healthy,approved,24580,487,4.8,Jan 2024,Jan 15 2024,https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400,25-35 min,2.3 km
+2,Pizza Paradise,Maria Garcia,maria@pizzaparadise.com,+1 (555) 222-3333,456 Italian Ave New York NY,Italian,approved,31200,623,4.6,Dec 2023,Dec 20 2023,https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400,30-40 min,3.1 km
+3,Sushi Master,Kenji Tanaka,kenji@sushimaster.com,+1 (555) 333-4444,789 Asia Blvd New York NY,Japanese,approved,42150,756,4.9,Nov 2023,Nov 25 2023,https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=400,35-45 min,4.2 km
+4,Taco Fiesta,Carlos Rodriguez,carlos@tacofiesta.com,+1 (555) 444-5555,321 Mexican Way New York NY,Mexican,pending,0,0,0,2 days ago,,https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?w=400,20-30 min,1.5 km
+5,Burger Heaven,Mike Johnson,mike@burgerheaven.com,+1 (555) 555-6666,654 Grill St New York NY,American,suspended,18900,412,4.3,Oct 2023,Oct 10 2023,https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400,20-30 min,1.8 km
+6,Thai Express,Li Wei,li@thaiexpress.com,+1 (555) 666-7777,987 Spice Lane New York NY,Thai,approved,15600,298,4.4,Sep 2023,Sep 15 2023,https://images.unsplash.com/photo-1559181567-c3190ca9959b?w=400,30-40 min,2.8 km
+7,Mediterranean Bistro,Ahmed Hassan,ahmed@medbistro.com,+1 (555) 777-8888,147 Olive St New York NY,Mediterranean,approved,22100,445,4.7,Aug 2023,Aug 20 2023,https://images.unsplash.com/photo-1544025162-d76694265947?w=400,25-35 min,3.5 km
+8,Indian Palace,Raj Patel,raj@indianpalace.com,+1 (555) 888-9999,258 Curry Ave New York NY,Indian,approved,19800,376,4.5,Jul 2023,Jul 25 2023,https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=400,30-40 min,2.1 km

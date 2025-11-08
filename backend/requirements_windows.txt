@@ -1,0 +1,12 @@
+Django==5.2.5
+django-cors-headers==4.7.0
+django-extensions==4.1
+django-filter==25.1
+djangorestframework==3.16.1
+djangorestframework_simplejwt==5.5.1
+python-dotenv==1.1.1
+django-environ
+drf_yasg
+whitenoise
+retell-sdk
+psycopg2-binary

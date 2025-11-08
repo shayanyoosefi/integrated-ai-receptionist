@@ -1,0 +1,9 @@
+id,name,email,phone,totalOrders,totalSpent,avgOrderValue,lastOrder,joined,status,favoriteItems
+1,Sarah Johnson,sarah.j@email.com,+1 (555) 123-4567,24,1240,51.67,2 days ago,Jan 2024,vip,"Caesar Salad, Grilled Chicken Bowl"
+2,Michael Chen,mchen@email.com,+1 (555) 234-5678,18,890,49.44,5 days ago,Feb 2024,regular,"Green Smoothie, Avocado Toast"
+3,Emily Rodriguez,emily.r@email.com,+1 (555) 345-6789,31,1680,54.19,1 day ago,Dec 2023,vip,"Sushi Roll, Miso Soup"
+4,David Kim,david.k@email.com,+1 (555) 456-7890,8,420,52.50,1 week ago,Mar 2024,new,"Burger, Fries"
+5,Jessica Taylor,j.taylor@email.com,+1 (555) 567-8901,15,725,48.33,4 days ago,Jan 2024,regular,"Pizza, Garlic Bread"
+6,Robert Wilson,robert.w@email.com,+1 (555) 678-9012,22,1150,52.27,3 days ago,Feb 2024,vip,"Caesar Salad, Quinoa Bowl"
+7,Lisa Anderson,lisa.a@email.com,+1 (555) 789-0123,12,580,48.33,6 days ago,Mar 2024,regular,"Sushi, Green Tea"
+8,James Brown,james.b@email.com,+1 (555) 890-1234,19,950,50.00,2 days ago,Jan 2024,regular,"Burger, Milkshake"

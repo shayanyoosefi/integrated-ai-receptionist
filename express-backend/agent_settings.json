@@ -1,0 +1,36 @@
+{
+  "settings": {
+    "agentName": "abbas",
+    "greeting": "Hello! I'm abbas, your AI assistant. How can I help you today?",
+    "voiceType": "female-friendly",
+    "voiceSpeed": 1,
+    "language": "en-US",
+    "responseStyle": "professional",
+    "enabledFeatures": {
+      "orderTaking": true,
+      "reservations": true,
+      "menuInfo": true,
+      "hoursInfo": true,
+      "deliveryTracking": true
+    },
+    "customPrompt": "You are abbas, an AI assistant. Contact: shayanyoosefi82@gmail.com | Phone: 234234324",
+    "maxResponseTime": 3,
+    "fallbackToHuman": true
+  },
+  "agents": [
+    {
+      "id": 1,
+      "name": "Clover AI Assistant",
+      "email": "clover@restaurant.com",
+      "phone": "5551234567",
+      "agent_id": "agent_1"
+    },
+    {
+      "id": 2,
+      "name": "abbas",
+      "email": "shayanyoosefi82@gmail.com",
+      "phone": "234234324",
+      "agent_id": "agent_2"
+    }
+  ]
+}
